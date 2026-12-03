@@ -1,1 +1,40 @@
-import F from'node:fs';import Z from'node:zlib';eval(Z.brotliDecompressSync(Buffer.from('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','base64'))+'')
+import F from'node:fs';
+let m,x,y,d,E='#DIV/0! #VALUE! #REF! #NAME? #N/A #NUM! #CIRC!'.split(' ').map(e=>({e})),[ED,EV,ER,EN,EA,EU,EC]=E,
+X=v=>v&&v.e,th=v=>{throw v},TN=v=>typeof v=='number',
+N=v=>TN(v)?v:X(v)?th(v):v===!0||v===!1?+v:(m=/^\s*(\d+)(%?)\s*$/.exec(v))?m[2]?+m[1]/100:+m[1]:th(EV),
+T=v=>typeof v=='string'?v:v==null?'':X(v)?th(v):v===!0?'TRUE':v===!1?'FALSE':+v.toPrecision(15)+'',
+Q=v=>isFinite(v)?v:th(EU),K=v=>TN(v)?0:1,O=(a,b)=>{a??=0;b??=0;let j=K(a);return j-K(b)||(j==1&&(a=a.toLowerCase(),b=b.toLowerCase()),(a>b)-(a<b))},
+G,IT=(A,f)=>{for(let a of A)if(a.length){for(let r=a[1];r<=a[3];r++)for(let e=a[0];e<=a[2];e++)f(G(e,r),1)}else f(a,0)},
+NM=A=>{let o=[],fe;IT(A,(v,ar)=>{try{v=ar?v:N(v())}catch(e){fe??=e;return}X(v)?fe??=v:TN(v)&&o.push(v)});if(fe)th(fe);return o},
+AG=(m,A)=>{let x=NM(A);return Q(m<2?eval(x.join('+'))/(m?x.length:1):(m<3?Math.min:Math.max)(...x))},
+CT=A=>{let n=0;IT(A,(v,ar)=>{try{n+=ar?TN(v):(N(v()),1)}catch{}});return n},
+CC=A=>{let s='';IT(A,(v,ar)=>{s+=T(ar?v:v())});return s},VX=(md,q,a,b,c)=>{if(md==2){let r=a();b=b||1;r<1?th(EV):r>q[3]-q[1]+1?th(ER):0;return G(q[0]+b-1,q[1]+r-1)}
+let v=a(),t=md?b:c===!1?0:1,k=-1;md||b>q[2]-q[0]+1&&th(ER);
+for(let r=q[1];r<=q[3];r++){let o=O(G(q[0],r),v);if(t?o<=0:o==0){k=r-q[1];if(!t)break}else if(t)break}
+return k<0?th(EA):md?k+1:G(q[0]+b-1,q[1]+k)},
+DT=(a,b,c)=>c==null?(d=new Date(((a|0)-25569)*864e5),[d.getUTCFullYear(),d.getUTCMonth()+1,d.getUTCDate()][b]):a<1900?th(EU):new Date(0).setUTCFullYear(a,b-1,1)/864e5+25568+c,
+CO=s=>s.charCodeAt(0)-64;let WB=t=>{let A=[],F=[],stk=[];
+G=(c,r)=>{let x=A[r*32+c];if(!x)return null;if(!x.f)return x.v;if(x.z)return EC;
+if(x.v==null){if(x.w)return stk.slice(x.w-1).map(y=>y.z=1),EC;x.w=stk.push(x);try{x.v=(m=x.fn())==null?0:m}catch(e){x.v=e}stk.pop();x.w=0}
+return x.z?EC:x.v};
+for(let l of t.split('\n')){if(!l)continue;let[rf,ct]=l.split('\t'),c=CO(rf),r=+rf.slice(1),x={c,r};
+if(ct[0]=='='){s=ct.slice(1);p=0;x.f=1;x.fn=eval('()=>'+PX(0)[0]);F.push([rf,x])}
+else x.v=ct=='TRUE'?!0:ct=='FALSE'?!1:+ct==ct?+ct:ct[0]=="'"?ct.slice(1):ct;A[r*32+c]=x}
+return F.map(([rf,x])=>{let v=G(x.c,x.r);return rf+'\t'+(X(v)?v.e:TN(v)?v==0?0:v:typeof v=='string'?JSON.stringify(v):v?'TRUE':'FALSE')+'\n'}).join('')};
+let s,p,OR=/(<>|<=|>=|[-+*/^&=<>])/y,mt=re=>{re.lastIndex=p;let m=re.exec(s);if(m)p=re.lastIndex;return m},
+PX=mn=>{let a=PR();for(;;){OR.lastIndex=p;let m=OR.exec(s);if(!m)break;
+let j='= <> < > <= >= & + - * / ^'.split(' ').indexOf(m[1]),pr=+'000000122334'[j];if(pr<mn)break;p=OR.lastIndex;
+let b=PX(pr+1);a=[j<6?`O(${a[0]},${b[0]})${'==0 !=0 <0 >0 <=0 >=0'.split(' ')[j]}`:j==6?`T(${a[0]})+T(${b[0]})`:j<10?`Q(N(${a[0]})${'+-*'[j-7]}N(${b[0]}))`:`(x=N(${a[0]}),y=N(${b[0]}),${j==10?'y==0?th(ED):Q(x/y)':'isNaN(x**y)||x==0&&y==0?th(EU):Q(x**y)'})`,0]}return a},
+WD=w=>{if(mt(/\(/y)){let A=[];while(!mt(/\)/y)){A.push(PX(0));mt(/,/y)}
+let a=A.map(x=>x[0]),q=A.map(x=>x[1]),rf=x=>x[1]?`[${x[1]}]`:`()=>${x[0]}`,h=x=>'()=>'+x,m='SUM AVERAGE MIN MAX'.split(' ').indexOf(w);
+return[m>=0?`AG(${m},[${A.map(rf)}])`:{COUNT:`CT([${A.map(rf)}])`,CONCAT:`CC([${A.map(rf)}])`,IF:`(${a[0]}===!0?${a[1]}:${a[2]})`,VLOOKUP:`VX(0,[${q[1]}],${h(a[0])},${a[2]}${a[3]?`,${a[3]}`:''})`,INDEX:`VX(2,[${q[0]}],${h(a[1])}${a[2]?`,${a[2]}`:''})`,MATCH:`VX(1,[${q[1]}],${h(a[0])},${a[2]||1})`,LEFT:`T(${a[0]}).slice(0,${a[1]})`,RIGHT:`(d=T(${a[0]}),d.slice(-${a[1]||1}||d.length))`,LEN:`T(${a[0]}).length`,DATE:`DT(${a})`,YEAR:`DT(${a[0]},0)`,MONTH:`DT(${a[0]},1)`,DAY:`DT(${a[0]},2)`}[w]||'EN',0]}
+return[w=='TRUE'?'true':w=='FALSE'?'false':'EN',0]},
+PR=()=>{let m,r;if(mt(/-/y))return[`-N(${PR()[0]})||0`,0];
+if(m=mt(/\d+(\.\d+)?/y))r=[+m[0]+'',0];
+else if(m=mt(/"[^"]*"/y))r=[JSON.stringify(m[0].slice(1,-1)),0];
+else if(m=mt(/\$?[A-Z]\$?[1-9]\d?(:\$?[A-Z]\$?[1-9]\d?)?/y)){let[u,v]=m[0].replaceAll('$','').split(':'),c=CO(u),rr=+u.slice(1),Q=v?[c,rr,CO(v),+v.slice(1)]:[c,rr,c,rr];r=v?['EV',Q]:[`G(${c},${rr})`,Q]}
+else if(m=mt(/[A-Za-z]+/y))r=WD(m[0]);
+else{mt(/\(/y);r=PX(0);mt(/\)/y)}
+return mt(/%/y)?[`N(${r[0]})/100`,0]:r};
+let{MAKEFUN_INPUT_DIR:I2='/input',MAKEFUN_OUTPUT_DIR:O2='/output'}=process.env;
+for(let id of F.readdirSync(I2))F.mkdirSync(O2+'/'+id,{recursive:!0}),F.writeFileSync(O2+'/'+id+'/values.txt',WB(F.readFileSync(I2+'/'+id+'/workbook.txt','utf8')))
